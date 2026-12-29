@@ -115,9 +115,27 @@ Clearing browser site data or using a different browser/profile may remove or ma
 - [Changelog](CHANGELOG.md)
 - [Contributing](CONTRIBUTING.md)
 
+### Repository structure
+
+```text
+BLACK-List/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   └── pull_request_template.md
+├── docs/
+│   └── USER_GUIDE.md
+├── .gitignore
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── README.md
+└── index.html
+```
+
 ### Feedback
 
-Found a bug or have an idea? Open an Issue in this repository and include clear steps to reproduce the problem, your browser, and any relevant screenshots.
+Found a bug or have an idea? Open an Issue in this repository and include clear steps to reproduce the problem, your browser, and any relevant screenshots. Use the repository templates for bug reports and feature requests.
 
 ---
 
@@ -218,9 +236,27 @@ BLACKLIST OS рассчитан на локальное хранение дан�
 - [История изменений](CHANGELOG.md)
 - [Как предложить изменение](CONTRIBUTING.md)
 
+### Структура репозитория
+
+```text
+BLACK-List/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   └── pull_request_template.md
+├── docs/
+│   └── USER_GUIDE.md
+├── .gitignore
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── README.md
+└── index.html
+```
+
 ### Обратная связь
 
-Нашёл ошибку или хочешь предложить улучшение? Создай Issue в этом репозитории. Опиши шаги для повторения проблемы, укажи браузер и приложи скриншоты, если они помогут разобраться.
+Нашёл ошибку или хочешь предложить улучшение? Создай Issue в этом репозитории. Опиши шаги для повторения проблемы, укажи браузер и приложи скриншоты, если они помогут разобраться. Для сообщений об ошибках и предложений используй шаблоны репозитория.
 
 ---
 
