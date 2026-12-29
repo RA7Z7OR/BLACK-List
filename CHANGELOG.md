@@ -5,8 +5,12 @@ All notable project changes are documented here.
 
 ## [Unreleased] / [В разработке]
 
-- Initial repository documentation added.
-- Добавлена первоначальная документация репозитория.
+- Added GitHub issue and pull request templates.
+- Added a repository-level `.gitignore` for local editor, OS, and temporary files.
+- Updated the README with the standard repository structure.
+- Добавлены шаблоны GitHub Issue и Pull Request.
+- Добавлен `.gitignore` для локальных файлов редакторов, ОС и временных данных.
+- README дополнен стандартной структурой репозитория.
 
 ## [1.0.0] — Initial repository version / Первая версия репозитория
 
